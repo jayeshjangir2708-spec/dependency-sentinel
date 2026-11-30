@@ -54,7 +54,15 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 streamlit run app.py
 ```
+## 📸 Dashboard Preview
 
+![Dependency Sentinel overview](assets/screenshots/overview.png)
+
+### Vulnerability Findings
+![Vulnerability findings](assets/screenshots/vulnerabilities.png)
+
+### Export Reports
+![SBOM and report exports](assets/screenshots/exports.png)
 ## Deploy on Streamlit Community Cloud
 
 This repository is configured for Streamlit Community Cloud:
